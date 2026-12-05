@@ -30,32 +30,9 @@
 
 </div>
 
-## Featured project · TZeroAlgorithm
+[![TZeroAlgorithm, local AST context engine and MCP server. GitHub snapshot: 1,145 public commits in 2026, 531 project commits, 146 stars, 60 public repos. Recent commits: verified updates, Windows packaging, and desktop reliability.](profile-showcase.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
 
-> **A local AST context engine for AI coding assistants.** Start with a smaller repo map, retrieve the full implementation when behavior matters, and check generated symbol references against the codebase.
-
-**Python + Rust** · **Local MCP server** · **AGPL-3.0** · **146 stars · 6 forks** <sub>Dec 5, 2026</sub>
-
-[Explore TZeroAlgorithm](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) · [Latest release](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest) · [Developer quickstart](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#developer-quickstart-30-seconds) · [Benchmark](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#current-model-comparison-raw-vs-pruned-python-context)
-
-**Measured example.** A six-question Python experiment used **2,345 → 1,772 input tokens (−24.4%)** with AST summaries. Interface accuracy stayed at **3/3**. Implementation accuracy fell to **0/3** when the relevant bodies were omitted, then returned to **3/3** in the follow-up that supplied the relevant full functions. [Recorded results and limitations](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#current-model-comparison-raw-vs-pruned-python-context)
-
-## GitHub contributions · 2026 snapshot
-
-- **1,145** [public commits indexed under my account in 2026](https://github.com/search?q=author%3Atoprakahmetaydogmus+committer-date%3A2026-01-01..2026-12-05&type=commits)
-- **531** [public commits indexed under my account in TZeroAlgorithm](https://github.com/search?q=repo%3Atoprakahmetaydogmus%2FTZeroAlgorithm+author%3Atoprakahmetaydogmus&type=commits)
-- **60** [public repositories](https://github.com/toprakahmetaydogmus?tab=repositories)
-
-<sub>Snapshot on Dec 5, 2026. Commit figures use GitHub Search and are separate from the profile contribution graph, which also includes other activity.</sub>
-
-### Recent work on TZeroAlgorithm
-
-- **Dec 5 · Verified updates** — Added SHA-256 verification to the upgrade flow. [`1cb578b`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/commit/1cb578b6276ffc4be634d92e9c0ea33e231b936d)
-- **Dec 4 · Windows packaging** — Shipped updated MSIX and setup installer packages alongside v12.4.1 hardening. [`2480ae4`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/commit/2480ae406f1819355064749bf6c9d6109897d8e3)
-- **Dec 1 · Desktop reliability** — Kept startup local and the desktop interface responsive. [`ea59a4f`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/commit/ea59a4f3077f21dae4f001dce427848e2f290768)
-
-[Full TZeroAlgorithm commit history](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/commits/main/) · [GitHub activity](https://github.com/toprakahmetaydogmus#year-link-2026)
-
+[Latest release](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest) · [Quickstart](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#developer-quickstart-30-seconds) · [Benchmark](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#current-model-comparison-raw-vs-pruned-python-context) · [Commit history](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/commits/main/)
 
 ---
 
