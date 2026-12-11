@@ -102,7 +102,7 @@ user:
 
 ### ⚡ `[ FLAGSHIP PROJECT SHOWCASE ]`
 
-> **Live project snapshot — Dec 11, 2026:** T-Zero v12.4.4 (released Dec 5); 158 GitHub stars, 6 forks, and 73 downloads of the latest release assets. In the last month, `tzero-mcp` recorded 6,011 npm downloads and 5,314 PyPI downloads. Download counts are package-download events, not unique users.
+> **Live project snapshot — Dec 11, 2026:** T-Zero v12.4.4 (released Dec 5); 158 GitHub stars, 6 forks, and 73 downloads of the latest release assets. PyPI Stats reports 30,722 `tzero-mcp` downloads including mirrors from Oct 8–Dec 10 (9,714 excluding mirrors); for the last 30 days, that is 16,233 including mirrors (5,314 excluding mirrors). npm recorded 6,011 downloads in the last 30 days. These are download events, not unique users.
 
 
 ```
@@ -120,7 +120,7 @@ user:
 [![Latest release](https://img.shields.io/github/v/release/toprakahmetaydogmus/TZeroAlgorithm?label=release)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest)
 [![Latest release downloads](https://img.shields.io/github/downloads/toprakahmetaydogmus/TZeroAlgorithm/latest/total?label=GitHub%20release%20downloads)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest)
 [![npm monthly downloads](https://img.shields.io/npm/dm/tzero-mcp?label=npm%20downloads%2Fmonth)](https://www.npmjs.com/package/tzero-mcp)
-[![PyPI monthly downloads](https://img.shields.io/pypi/dm/tzero-mcp?label=PyPI%20downloads%2Fmonth)](https://pypi.org/project/tzero-mcp/)
+[![PyPI monthly downloads excluding mirrors](https://img.shields.io/pypi/dm/tzero-mcp?label=PyPI%20downloads%2Fmonth%20direct)](https://pypi.org/project/tzero-mcp/)
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-T--Zero%20Launch-DA552F?style=flat-square&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/tzeroalgorithm?launch=tzeroalgorithm)
 [![Open in Colab](https://img.shields.io/badge/%F0%9F%9A%80%20Colab-Live%20Demo-f9ab00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/toprakahmetaydogmus/TZeroAlgorithm/blob/main/notebooks/tzero_quickstart.ipynb)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Zero--GPU%20Demo-ffd21e?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/toprakke4/tzero-token-reducer)
