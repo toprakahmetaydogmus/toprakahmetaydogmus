@@ -30,7 +30,7 @@
 
 </div>
 
-[![TZeroAlgorithm, local AST context engine and MCP server. GitHub snapshot: 1,145 public commits in 2026, 531 project commits, 146 stars, 60 public repos. Recent commits: verified updates, Windows packaging, and desktop reliability.](profile-showcase.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
+[![TZeroAlgorithm, local AST context engine and MCP server. GitHub snapshot: 1,177 public commits in 2026, 543 project commits, 158 stars, and 60 public repositories. Latest release: v12.4.4.](profile-showcase.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
 
 [Latest release](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest) · [Quickstart](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#developer-quickstart-30-seconds) · [Benchmark](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#current-model-comparison-raw-vs-pruned-python-context) · [Commit history](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/commits/main/)
 
@@ -102,7 +102,7 @@ user:
 
 ### ⚡ `[ FLAGSHIP PROJECT SHOWCASE ]`
 
-> This showcase records the v12.3.2 milestone. For the current version, see [latest releases](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest).
+> **Live project snapshot — Dec 11, 2026:** T-Zero v12.4.4 (released Dec 5); 158 GitHub stars, 6 forks, and 73 downloads of the latest release assets. In the last month, `tzero-mcp` recorded 6,011 npm downloads and 5,314 PyPI downloads. Download counts are package-download events, not unique users.
 
 
 ```
@@ -113,17 +113,23 @@ user:
 
 <div align="center">
 
-### 🧠 [T-Zero: Deterministic AST Context Compressor & MCP Server (v12.3.2)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
-*Cuts AI coding context tokens by up to 95% with Rust + Python Hybrid AST pruning, Pre-Flight Reality-Lock, 180-Tier Anti-REA Armor, 100% Zero-Leak Audit, and 21 Canonical (58 Runtime) MCP tools for Cursor, Claude Code, Windsurf, and Antigravity IDE.*
+### 🧠 [T-Zero: Local AST Context Engine & MCP Server (v12.4.4)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
+*A local-first Python + Rust tool for AI coding assistants: it keeps the selected file intact and represents nearby dependencies as compact, typed AST signatures. In one 352-file repository snapshot, context fell from 1,790,208 raw-source tokens to 98,461 Tier-2 AST tokens (94.5% fewer); results vary by repository and task.*
 
 [![Star T-Zero](https://img.shields.io/github/stars/toprakahmetaydogmus/TZeroAlgorithm?style=social)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
+[![Latest release](https://img.shields.io/github/v/release/toprakahmetaydogmus/TZeroAlgorithm?label=release)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest)
+[![Latest release downloads](https://img.shields.io/github/downloads/toprakahmetaydogmus/TZeroAlgorithm/latest/total?label=GitHub%20release%20downloads)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest)
+[![npm monthly downloads](https://img.shields.io/npm/dm/tzero-mcp?label=npm%20downloads%2Fmonth)](https://www.npmjs.com/package/tzero-mcp)
+[![PyPI monthly downloads](https://img.shields.io/pypi/dm/tzero-mcp?label=PyPI%20downloads%2Fmonth)](https://pypi.org/project/tzero-mcp/)
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-T--Zero%20Launch-DA552F?style=flat-square&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/tzeroalgorithm?launch=tzeroalgorithm)
 [![Open in Colab](https://img.shields.io/badge/%F0%9F%9A%80%20Colab-Live%20Demo-f9ab00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/toprakahmetaydogmus/TZeroAlgorithm/blob/main/notebooks/tzero_quickstart.ipynb)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Zero--GPU%20Demo-ffd21e?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/toprakke4/tzero-token-reducer)
 [![Live Vercel Hub](https://img.shields.io/badge/%E2%9A%A1%20Live%20Hub-Vercel-000000?style=flat-square&logo=vercel)](https://tzero-indol.vercel.app)
-[![PyPI](https://img.shields.io/badge/pypi-v12.3.2-3b82f6?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/tzero-mcp/)
+[![PyPI](https://img.shields.io/pypi/v/tzero-mcp?logo=pypi&logoColor=white)](https://pypi.org/project/tzero-mcp/)
 [![npm](https://img.shields.io/npm/v/tzero-mcp?style=flat-square&logo=npm&color=cb3837)](https://www.npmjs.com/package/tzero-mcp)
-[![Open VSX](https://img.shields.io/badge/open--vsx-v12.3.2-8b5cf6?style=flat-square&logo=openvsx&logoColor=white)](https://open-vsx.org/extension/siber-akademi/tzero-vscode)
+[![Open VSX](https://img.shields.io/open-vsx/v/siber-akademi/tzero-vscode?style=flat-square&logo=openvsx&logoColor=white)](https://open-vsx.org/extension/siber-akademi/tzero-vscode)
+
+**Get started:** [Latest release](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest) · [Windows x64 ZIP](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/download/v12.4.4/TZero-v12.4.4-Windows-x64.zip) · [Windows MSIX](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/download/v12.4.4/TZero-v12.4.4.msix) · `npx -y tzero-mcp@latest` · `python -m pip install --upgrade tzero-mcp` · [Benchmark report](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/REAL_PC_BENCHMARK_REPORT.md)
 
 <p align="center">
   <a href="https://vibeshelf.co/tool/t-zero/"><img src="https://vibeshelf.co/badge.svg" width="200" height="44" alt="Listed on VibeShelf"/></a>
@@ -133,7 +139,7 @@ user:
 
 | Project | Domain | Architecture & Key Features | Repository |
 |:---|:---|:---|:---:|
-| 🧠 **T-Zero v12.3.2 (Flagship)** | `AI & MCP Server` | Rust + Python Hybrid AST Context Compressor (95% reduction), 180-Tier Anti-REA Armor, Reality-Lock, Zero-Leak Auto-Vault & 21/58 MCP Tools | [**Explore (⭐ Star)**](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) |
+| 🧠 **T-Zero v12.4.4 (Flagship)** | `AI & MCP Server` | Local Python + Rust AST context engine and MCP server; one 352-file benchmark snapshot showed 94.5% fewer context tokens | [**Explore (⭐ Star)**](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) |
 | 🩺 **T-Zero PC-Fixer** | `OS & Codebase Doctor`| Autonomous Self-Healing Operating System Doctor & Codebase Surgeon (12,600+ Lines Pure Python) | [**Explore (⭐ Star)**](https://github.com/toprakahmetaydogmus/tzero-pc-fixer) |
 | 🛡️ **Cybersecurity Monorepo** | `Enterprise Sec` | 20 End-to-End Labs (AD CS ESC1-8, SIEM, Falco eBPF, PQC, DFIR) | [**Explore**](https://github.com/toprakahmetaydogmus/cybersecurity-ecosystem) |
 | 📡 **ESP8266 RF Testbed** | `Embedded IoT` | 2.4GHz Multi-Channel Spectrum Analyzer & Web GUI Controller | [**Explore**](https://github.com/toprakahmetaydogmus/esp8266-nrf24-jammer) |
