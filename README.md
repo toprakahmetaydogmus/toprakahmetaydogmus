@@ -30,7 +30,7 @@
 
 </div>
 
-[![TZeroAlgorithm, local AST context engine and MCP server. GitHub snapshot: 1,177 public commits in 2026, 543 project commits, 158 stars, and 60 public repositories. Latest release: v12.4.4.](profile-showcase.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
+[![TZeroAlgorithm, local AST context engine and MCP server. GitHub snapshot: 1,179 public commits in 2026, 543 project commits, 160 stars, and 60 public repositories. Latest release: v12.4.4.](profile-showcase.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
 
 [Latest release](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest) · [Quickstart](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#developer-quickstart-30-seconds) · [Benchmark](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#current-model-comparison-raw-vs-pruned-python-context) · [Commit history](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/commits/main/)
 
@@ -102,7 +102,7 @@ user:
 
 ### ⚡ `[ FLAGSHIP PROJECT SHOWCASE ]`
 
-> **Live project snapshot — Dec 11, 2026:** T-Zero v12.4.4 (released Dec 5); 158 GitHub stars, 6 forks, and 73 downloads of the latest release assets. PyPI Stats reports 30,722 `tzero-mcp` downloads including mirrors from Oct 8–Dec 10 (9,714 excluding mirrors); for the last 30 days, that is 16,233 including mirrors (5,314 excluding mirrors). npm recorded 6,011 downloads in the last 30 days. These are download events, not unique users.
+> **Verified snapshot — Dec 11, 2026:** T-Zero v12.4.4 (released Dec 5); 160 GitHub stars, 6 forks, and 73 downloads of the latest release assets. PyPI Stats reports 30,722 `tzero-mcp` downloads including mirrors from Oct 8–Dec 10 (9,714 excluding mirrors); for the last 30 days, that is 16,233 including mirrors (5,314 excluding mirrors). npm recorded 6,011 downloads in the last 30 days. These are download events, not unique users.
 
 
 ```
