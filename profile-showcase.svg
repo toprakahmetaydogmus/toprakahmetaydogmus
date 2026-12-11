@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="544" viewBox="0 0 1000 544" role="img" aria-labelledby="title description">
   <title id="title">TZeroAlgorithm and GitHub activity</title>
-  <desc id="description">Local AST context engine and MCP server. December 11, 2026 snapshot: 1,179 indexed public commits in 2026, 543 indexed project commits, and 60 public repositories. The live GitHub star count is displayed in the profile README badge. Latest release: v12.4.4.</desc>
+  <!-- METRICS_DESCRIPTION_START -->
+  <desc id="description">Local AST context engine and MCP server. Dec 11, 2026 snapshot: 1,181 indexed public commits in 2026, 543 indexed project commits, and 60 public repositories. GitHub stars are shown by the live profile badge. Latest release: v12.4.4.</desc>
+<!-- METRICS_DESCRIPTION_END -->
   <defs>
     <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#191633"/><stop offset=".58" stop-color="#111125"/><stop offset="1" stop-color="#0c0d1d"/>
@@ -51,24 +53,32 @@
         <rect x="506" y="218" width="217" height="117" rx="18"/>
         <rect x="735" y="218" width="217" height="117" rx="18"/>
       </g>
+      <!-- METRICS_NUMBERS_START -->
       <g fill="#faf8ff" font-size="43" font-weight="750" letter-spacing="-1.4">
-        <text x="69" y="268">1,179</text><text x="298" y="268">543</text><text x="527" y="268">LIVE</text><text x="756" y="268">60</text>
+        <text x="69" y="268">1,181</text><text x="298" y="268">543</text><text x="527" y="268">LIVE</text><text x="756" y="268">60</text>
       </g>
+<!-- METRICS_NUMBERS_END -->
+      <!-- METRICS_LABELS_START -->
       <g fill="#dcd2ff" font-size="15" font-weight="650">
         <text x="70" y="299">Public commits in 2026</text><text x="299" y="299">TZeroAlgorithm commits</text>
         <text x="528" y="299">Star count · badge below</text><text x="757" y="299">Public repositories</text>
       </g>
+<!-- METRICS_LABELS_END -->
       <path d="M49 360H951" stroke="#52466e"/>
       <text x="49" y="396" fill="#c5b7ff" font-size="13" font-weight="700" letter-spacing="2.4">RECENT COMMITS</text>
       <path d="M56 430H945" stroke="#9e89ef" opacity=".52"/>
       <g fill="#d5c6ff"><circle cx="55" cy="430" r="4"/><circle cx="366" cy="430" r="4"/><circle cx="677" cy="430" r="4"/></g>
+      <!-- METRICS_COMMITS_START -->
       <g fill="#f1eaff" font-size="21" font-weight="700">
-        <text x="49" y="465">v12.4.4 release sync</text><text x="360" y="465">GUI test fix</text><text x="671" y="465">CLI/MCP/GUI fixes</text>
+        <text x="49" y="465">Chore: sync npm mirror...</text><text x="360" y="465">Fix: collect Tk objects...</text><text x="671" y="465">Fix: normalize...</text>
       </g>
       <g fill="#bdb0e4" font-family="Consolas, monospace" font-size="14">
         <text x="49" y="488">DEC 07  ·  b855f04</text><text x="360" y="488">DEC 06  ·  cbf45cb</text><text x="671" y="488">DEC 06  ·  639c430</text>
       </g>
+<!-- METRICS_COMMITS_END -->
+      <!-- METRICS_FOOTER_START -->
       <text x="49" y="521" fill="#a499c5" font-size="13">GitHub snapshot · Dec 11, 2026 · Commit counts from public search</text>
+<!-- METRICS_FOOTER_END -->
     </g>
   </g>
   <rect x="1" y="1" width="998" height="542" rx="32" fill="none" stroke="url(#frame)" stroke-width="2"/>

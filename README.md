@@ -30,7 +30,7 @@
 
 </div>
 
-[![TZeroAlgorithm, local AST context engine and MCP server. GitHub snapshot: 1,179 public commits in 2026, 543 project commits, and 60 public repositories. GitHub stars are shown by the live badge below. Latest release: v12.4.4.](profile-showcase.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
+[![TZeroAlgorithm, local AST context engine and MCP server. The profile graphic shows refreshed GitHub activity; the star count is live in the badge below.](profile-showcase.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
 
 [Latest release](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest) · [Quickstart](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#developer-quickstart-30-seconds) · [Benchmark](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#current-model-comparison-raw-vs-pruned-python-context) · [Commit history](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/commits/main/)
 
@@ -102,7 +102,13 @@ user:
 
 ### ⚡ `[ FLAGSHIP PROJECT SHOWCASE ]`
 
-> **Verified snapshot — Dec 11, 2026:** T-Zero v12.4.4 (released Dec 5); 6 forks and 73 downloads of the latest release assets. GitHub stars are shown by the live badge below. PyPI Stats reports 30,722 `tzero-mcp` downloads including mirrors from Oct 8–Dec 10 (9,714 excluding mirrors); for the last 30 days, that is 16,233 including mirrors (5,314 excluding mirrors). npm recorded 6,011 downloads in the last 30 days. These are download events, not unique users.
+<!-- TZERO_METRICS_START -->
+> **Automated snapshot — Dec 11, 2026 UTC**
+> - **T-Zero:** `v12.4.4` (released Dec 5, 2026); 6 forks; 73 downloads across latest release assets.
+> - **PyPI Stats (`tzero-mcp`):** 30,722 downloads including mirrors / 9,714 excluding mirrors (Oct 8–Dec 10, 2026); last 30 days: 16,233 including / 5,314 excluding mirrors.
+> - **npm:** 6,011 downloads (Nov 11–Dec 10, 2026). GitHub stars are shown in the live badge below.
+> Download totals are events, not unique installs.
+<!-- TZERO_METRICS_END -->
 
 
 ```
@@ -113,7 +119,7 @@ user:
 
 <div align="center">
 
-### 🧠 [T-Zero: Local AST Context Engine & MCP Server (v12.4.4)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
+### 🧠 [T-Zero: Local AST Context Engine & MCP Server](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
 *A local-first Python + Rust tool for AI coding assistants: it keeps the selected file intact and represents nearby dependencies as compact, typed AST signatures. In one 352-file repository snapshot, context fell from 1,790,208 raw-source tokens to 98,461 Tier-2 AST tokens (94.5% fewer); results vary by repository and task.*
 
 [![Live GitHub stars](https://img.shields.io/github/stars/toprakahmetaydogmus/TZeroAlgorithm?style=flat&label=GitHub%20stars)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
@@ -129,7 +135,7 @@ user:
 [![npm](https://img.shields.io/npm/v/tzero-mcp?style=flat-square&logo=npm&color=cb3837)](https://www.npmjs.com/package/tzero-mcp)
 [![Open VSX](https://img.shields.io/open-vsx/v/siber-akademi/tzero-vscode?style=flat-square&logo=openvsx&logoColor=white)](https://open-vsx.org/extension/siber-akademi/tzero-vscode)
 
-**Get started:** [Latest release](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest) · [Windows x64 ZIP](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/download/v12.4.4/TZero-v12.4.4-Windows-x64.zip) · [Windows MSIX](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/download/v12.4.4/TZero-v12.4.4.msix) · `npx -y tzero-mcp@latest` · `python -m pip install --upgrade tzero-mcp` · [Benchmark report](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/REAL_PC_BENCHMARK_REPORT.md)
+**Get started:** [Latest release and Windows downloads](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest) · `npx -y tzero-mcp@latest` · `python -m pip install --upgrade tzero-mcp` · [Benchmark report](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/REAL_PC_BENCHMARK_REPORT.md)
 
 <p align="center">
   <a href="https://vibeshelf.co/tool/t-zero/"><img src="https://vibeshelf.co/badge.svg" width="200" height="44" alt="Listed on VibeShelf"/></a>
@@ -139,7 +145,7 @@ user:
 
 | Project | Domain | Architecture & Key Features | Repository |
 |:---|:---|:---|:---:|
-| 🧠 **T-Zero v12.4.4 (Flagship)** | `AI & MCP Server` | Local Python + Rust AST context engine and MCP server; one 352-file benchmark snapshot showed 94.5% fewer context tokens | [**Explore (⭐ Star)**](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) |
+| 🧠 **T-Zero (Flagship)** | `AI & MCP Server` | Local Python + Rust AST context engine and MCP server; one 352-file benchmark snapshot showed 94.5% fewer context tokens | [**Explore (⭐ Star)**](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) |
 | 🩺 **T-Zero PC-Fixer** | `OS & Codebase Doctor`| Autonomous Self-Healing Operating System Doctor & Codebase Surgeon (12,600+ Lines Pure Python) | [**Explore (⭐ Star)**](https://github.com/toprakahmetaydogmus/tzero-pc-fixer) |
 | 🛡️ **Cybersecurity Monorepo** | `Enterprise Sec` | 20 End-to-End Labs (AD CS ESC1-8, SIEM, Falco eBPF, PQC, DFIR) | [**Explore**](https://github.com/toprakahmetaydogmus/cybersecurity-ecosystem) |
 | 📡 **ESP8266 RF Testbed** | `Embedded IoT` | 2.4GHz Multi-Channel Spectrum Analyzer & Web GUI Controller | [**Explore**](https://github.com/toprakahmetaydogmus/esp8266-nrf24-jammer) |
