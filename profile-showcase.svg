@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="544" viewBox="0 0 1000 544" role="img" aria-labelledby="title description">
   <title id="title">TZeroAlgorithm and GitHub activity</title>
-  <desc id="description">Local AST context engine and MCP server. December 11, 2026 snapshot: 1,179 indexed public commits in 2026, 543 indexed project commits, 160 GitHub stars, and 60 public repositories. Latest release: v12.4.4.</desc>
+  <desc id="description">Local AST context engine and MCP server. December 11, 2026 snapshot: 1,179 indexed public commits in 2026, 543 indexed project commits, and 60 public repositories. The live GitHub star count is displayed in the profile README badge. Latest release: v12.4.4.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#191633"/><stop offset=".58" stop-color="#111125"/><stop offset="1" stop-color="#0c0d1d"/>
@@ -52,11 +52,11 @@
         <rect x="735" y="218" width="217" height="117" rx="18"/>
       </g>
       <g fill="#faf8ff" font-size="43" font-weight="750" letter-spacing="-1.4">
-        <text x="69" y="268">1,179</text><text x="298" y="268">543</text><text x="527" y="268">160</text><text x="756" y="268">60</text>
+        <text x="69" y="268">1,179</text><text x="298" y="268">543</text><text x="527" y="268">LIVE</text><text x="756" y="268">60</text>
       </g>
       <g fill="#dcd2ff" font-size="15" font-weight="650">
         <text x="70" y="299">Public commits in 2026</text><text x="299" y="299">TZeroAlgorithm commits</text>
-        <text x="528" y="299">TZeroAlgorithm stars</text><text x="757" y="299">Public repositories</text>
+        <text x="528" y="299">Star count · badge below</text><text x="757" y="299">Public repositories</text>
       </g>
       <path d="M49 360H951" stroke="#52466e"/>
       <text x="49" y="396" fill="#c5b7ff" font-size="13" font-weight="700" letter-spacing="2.4">RECENT COMMITS</text>

@@ -30,7 +30,7 @@
 
 </div>
 
-[![TZeroAlgorithm, local AST context engine and MCP server. GitHub snapshot: 1,179 public commits in 2026, 543 project commits, 160 stars, and 60 public repositories. Latest release: v12.4.4.](profile-showcase.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
+[![TZeroAlgorithm, local AST context engine and MCP server. GitHub snapshot: 1,179 public commits in 2026, 543 project commits, and 60 public repositories. GitHub stars are shown by the live badge below. Latest release: v12.4.4.](profile-showcase.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
 
 [Latest release](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest) · [Quickstart](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#developer-quickstart-30-seconds) · [Benchmark](https://github.com/toprakahmetaydogmus/TZeroAlgorithm#current-model-comparison-raw-vs-pruned-python-context) · [Commit history](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/commits/main/)
 
@@ -102,7 +102,7 @@ user:
 
 ### ⚡ `[ FLAGSHIP PROJECT SHOWCASE ]`
 
-> **Verified snapshot — Dec 11, 2026:** T-Zero v12.4.4 (released Dec 5); 160 GitHub stars, 6 forks, and 73 downloads of the latest release assets. PyPI Stats reports 30,722 `tzero-mcp` downloads including mirrors from Oct 8–Dec 10 (9,714 excluding mirrors); for the last 30 days, that is 16,233 including mirrors (5,314 excluding mirrors). npm recorded 6,011 downloads in the last 30 days. These are download events, not unique users.
+> **Verified snapshot — Dec 11, 2026:** T-Zero v12.4.4 (released Dec 5); 6 forks and 73 downloads of the latest release assets. GitHub stars are shown by the live badge below. PyPI Stats reports 30,722 `tzero-mcp` downloads including mirrors from Oct 8–Dec 10 (9,714 excluding mirrors); for the last 30 days, that is 16,233 including mirrors (5,314 excluding mirrors). npm recorded 6,011 downloads in the last 30 days. These are download events, not unique users.
 
 
 ```
@@ -116,7 +116,7 @@ user:
 ### 🧠 [T-Zero: Local AST Context Engine & MCP Server (v12.4.4)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
 *A local-first Python + Rust tool for AI coding assistants: it keeps the selected file intact and represents nearby dependencies as compact, typed AST signatures. In one 352-file repository snapshot, context fell from 1,790,208 raw-source tokens to 98,461 Tier-2 AST tokens (94.5% fewer); results vary by repository and task.*
 
-[![Star T-Zero](https://img.shields.io/github/stars/toprakahmetaydogmus/TZeroAlgorithm?style=social)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
+[![Live GitHub stars](https://img.shields.io/github/stars/toprakahmetaydogmus/TZeroAlgorithm?style=flat&label=GitHub%20stars)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
 [![Latest release](https://img.shields.io/github/v/release/toprakahmetaydogmus/TZeroAlgorithm?label=release)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest)
 [![Latest release downloads](https://img.shields.io/github/downloads/toprakahmetaydogmus/TZeroAlgorithm/latest/total?label=GitHub%20release%20downloads)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/latest)
 [![npm monthly downloads](https://img.shields.io/npm/dm/tzero-mcp?label=npm%20downloads%2Fmonth)](https://www.npmjs.com/package/tzero-mcp)
