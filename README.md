@@ -5,7 +5,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <a href="https://github.com/toprakahmetaydogmus">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:090d16,25:1a1b26,50:24283b,75:7aa2f7,100:bb9af7&height=260&section=header&text=TOPRAK%20AHMET%20AYDO%C4%9EMU%C5%9E&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=%E2%9A%94%EF%B8%8F%20Cybersecurity%20Specialist%20%E2%80%A2%20Reverse%20Engineer%20%E2%80%A2%20Embedded%20IoT%20Architect%20%F0%9F%8C%B8&descFontSize=16&descAlignY=58&descAlign=50" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:090d16,25:1a1b26,50:24283b,75:7aa2f7,100:bb9af7&height=260&section=header&text=TOPRAK%20AHMET%20AYDO%C4%9EMU%C5%9E&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=%E2%9A%94%EF%B8%8F%20Cybersecurity%20Reverse%20Engineer%20%E2%80%A2%20Embedded%20IoT%20Architect%20%F0%9F%8C%B8&descFontSize=16&descAlignY=58&descAlign=50" width="100%" alt="Header Banner" />
 </a>
 
 <p align="center">
