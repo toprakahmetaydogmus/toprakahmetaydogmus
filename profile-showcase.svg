@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="544" viewBox="0 0 1000 544" role="img" aria-labelledby="title description">
   <title id="title">TZeroAlgorithm and GitHub activity</title>
   <!-- METRICS_DESCRIPTION_START -->
-  <desc id="description">Local AST context engine and MCP server. Dec 20, 2026 snapshot: 1,180 indexed public commits in 2026, 550 indexed project commits, and 60 public repositories. GitHub stars are shown by the live profile badge. Latest release: v12.4.4.</desc>
+  <desc id="description">Local AST context engine and MCP server. Dec 21, 2026 snapshot: 1,185 indexed public commits in 2026, 555 indexed project commits, and 60 public repositories. GitHub stars are shown by the live profile badge. Latest release: v12.4.4.</desc>
 <!-- METRICS_DESCRIPTION_END -->
   <defs>
     <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
@@ -55,7 +55,7 @@
       </g>
       <!-- METRICS_NUMBERS_START -->
       <g fill="#faf8ff" font-size="43" font-weight="750" letter-spacing="-1.4">
-        <text x="69" y="268">1,180</text><text x="298" y="268">550</text><text x="527" y="268">LIVE</text><text x="756" y="268">60</text>
+        <text x="69" y="268">1,185</text><text x="298" y="268">555</text><text x="527" y="268">LIVE</text><text x="756" y="268">60</text>
       </g>
 <!-- METRICS_NUMBERS_END -->
       <!-- METRICS_LABELS_START -->
@@ -70,14 +70,14 @@
       <g fill="#d5c6ff"><circle cx="55" cy="430" r="4"/><circle cx="366" cy="430" r="4"/><circle cx="677" cy="430" r="4"/></g>
       <!-- METRICS_COMMITS_START -->
       <g fill="#f1eaff" font-size="21" font-weight="700">
-        <text x="49" y="465">Update README.md</text><text x="360" y="465">Update README.md</text><text x="671" y="465">Update README.md</text>
+        <text x="49" y="465">Fix: remove files field...</text><text x="360" y="465">Fix: fix bm25 test,...</text><text x="671" y="465">Fix: resolve Rust...</text>
       </g>
       <g fill="#bdb0e4" font-family="Consolas, monospace" font-size="14">
-        <text x="49" y="488">DEC 18  ·  ff395ec</text><text x="360" y="488">DEC 14  ·  6d1d1b4</text><text x="671" y="488">DEC 14  ·  b0e77cf</text>
+        <text x="49" y="488">DEC 21  ·  6f1da9f</text><text x="360" y="488">DEC 21  ·  ec0111b</text><text x="671" y="488">DEC 21  ·  a00d178</text>
       </g>
 <!-- METRICS_COMMITS_END -->
       <!-- METRICS_FOOTER_START -->
-      <text x="49" y="521" fill="#a499c5" font-size="13">GitHub snapshot · Dec 20, 2026 · Commit counts from public search</text>
+      <text x="49" y="521" fill="#a499c5" font-size="13">GitHub snapshot · Dec 21, 2026 · Commit counts from public search</text>
 <!-- METRICS_FOOTER_END -->
     </g>
   </g>
