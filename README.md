@@ -103,10 +103,10 @@ user:
 ### ⚡ `[ FLAGSHIP PROJECT SHOWCASE ]`
 
 <!-- TZERO_METRICS_START -->
-> **Automated snapshot — Dec 31, 2026 UTC**
+> **Automated snapshot — Jan 1, 2027 UTC**
 > - **T-Zero:** `v12.4.8` (released Dec 29, 2026); 11 forks; 27 downloads across latest release assets.
-> - **PyPI Stats (`tzero-mcp`):** 37,244 downloads including mirrors / 11,091 excluding mirrors (Oct 8–Dec 30, 2026); last 30 days: 14,628 including / 4,632 excluding mirrors.
-> - **npm:** 5,943 downloads (Dec 1–30, 2026). GitHub stars are shown in the live badge below.
+> - **PyPI Stats (`tzero-mcp`):** 37,469 downloads including mirrors / 11,190 excluding mirrors (Oct 8–Dec 31, 2026); last 30 days: 14,110 including / 4,512 excluding mirrors.
+> - **npm:** 5,530 downloads (Dec 2–31, 2026). GitHub stars are shown in the live badge below.
 > Download totals are events, not unique installs.
 <!-- TZERO_METRICS_END -->
 
